@@ -2,6 +2,10 @@
 
 追踪每日体重变化、管理减重目标的单页面应用，数据基于浏览器 localStorage 本地持久化，无需后端。
 
+## 在线预览
+
+访问 [https://zhimingbai.github.io/weight-agent/#/](https://zhimingbai.github.io/weight-agent/#/) 直接体验。
+
 ## 功能
 
 - **数据看板** — 当前体重、BMI 指数（含偏瘦/正常/偏胖/肥胖分级）、已减重量、目标进度条
@@ -21,7 +25,7 @@
 | CSS | Tailwind CSS v4 |
 | 图表 | ECharts + vue-echarts |
 | 状态管理 | Pinia（localStorage 自动同步） |
-| 路由 | Vue Router 4（History 模式） |
+| 路由 | Vue Router 4（Hash 模式） |
 | 开发工具 | oxlint (lint) + oxfmt (format) + vue-tsc (typecheck) + vite-plugin-vue-devtools |
 
 ## 快速开始
