@@ -1,0 +1,18 @@
+{
+  "plugins": ["typescript", "vue", "unicorn"],
+  "env": { "browser": true },
+  "rules": {
+    "no-unused-vars": "error",
+    "no-var": "error",
+    "prefer-const": "error",
+    "eqeqeq": "error",
+    "no-console": "warn",
+    "no-debugger": "error",
+    "no-alert": "off",
+    "no-template-curly-in-string": "error",
+    "no-unsafe-finally": "error",
+    "no-array-constructor": "error",
+    "no-new-wrappers": "error",
+    "no-throw-literal": "error"
+  }
+}
