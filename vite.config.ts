@@ -5,6 +5,6 @@ import vueDevTools from "vite-plugin-vue-devtools";
 import oxlint from "vite-plugin-oxlint";
 
 export default defineConfig({
-  base: "/weight/",
+  base: "/weight-agent/",
   plugins: [vue(), tailwindcss(), vueDevTools(), oxlint()],
 });
